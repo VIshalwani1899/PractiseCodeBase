@@ -1,0 +1,14 @@
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\bin\Debug\net8.0\CodeBase.exe
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\bin\Debug\net8.0\CodeBase.deps.json
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\bin\Debug\net8.0\CodeBase.runtimeconfig.json
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\bin\Debug\net8.0\CodeBase.dll
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\bin\Debug\net8.0\CodeBase.pdb
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\obj\Debug\net8.0\CodeBase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\obj\Debug\net8.0\CodeBase.AssemblyInfoInputs.cache
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\obj\Debug\net8.0\CodeBase.AssemblyInfo.cs
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\obj\Debug\net8.0\CodeBase.csproj.CoreCompileInputs.cache
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\obj\Debug\net8.0\CodeBase.dll
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\obj\Debug\net8.0\refint\CodeBase.dll
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\obj\Debug\net8.0\CodeBase.pdb
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\obj\Debug\net8.0\CodeBase.genruntimeconfig.cache
+C:\Users\vww921607\source\repos\CodeBase\CodeBase\obj\Debug\net8.0\ref\CodeBase.dll
